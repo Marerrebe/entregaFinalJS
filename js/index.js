@@ -15,7 +15,7 @@ function mostrarProductos(){
                 <p>${producto.descripcion}</p>
                 <span class="precio">$${producto.precio}</span>
                 <button onclick="agregarProducto(${producto.id})">
-                    Agregar al carrito
+                   <i class ="fa-solid fa cart-plus"> </i> Agregar al carrito
                 </button>
             </div>
         </article>
@@ -25,11 +25,11 @@ function mostrarProductos(){
 
 mostrarProductos();
 
-// Carrito: guarda los productos que se van agregando
+// // Carrito: guarda los productos que se van agregando y aparece en la consola del navegador
 
-function agregarProducto(id){
-    console.log("Producto agregado:", id);
-}
+// function agregarProducto(id){
+//     console.log("Producto agregado:", id);
+// }
 
 
 /*la card como estaba en el html anterior puesta una x una

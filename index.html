@@ -21,7 +21,12 @@
         <li><a href="#productos"><i class="fa-solid fa-paintbrush"></i> Obras</a></li>
         <li><a href="#"><i class="fa-regular fa-newspaper"></i> Portfolio</a></li>
         <li><a href="#contacto"><i class="fa-solid fa-square-phone"></i> Contacto</a></li>
-        <li><a href="#"><i class="fa-solid fa-palette"></i></i> Talleres</a></li>
+        <li>
+          <a href="finalizar.html" class ="icono-carrito">
+            <i class="fa-solid fa-cart-shopping"></i> Carrito
+            <span id="contador-carrito" class="contador">0</span>
+          </a>
+        </li>
       </ul>
     </nav>
     
@@ -110,10 +115,14 @@
   <p class="copyright">&copy; 2026 TalentoTech Art</p>
 </footer>
 
+<!-- SweetAlert2: libreria para mostrar cosas lindas-->
+ <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.12.4/dist/sweetalert.all.min.js "></script>
+
  <!--para comunicar con js-->
 
-<script src="productos.js"></script>
-<script src="index.js"></script>
+<script src="js/productos.js"></script>
+<script src="js/index.js"></script>
+<script src="js/carrito.js"></script>
 
 </body>
 </html>
