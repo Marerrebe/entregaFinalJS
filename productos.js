@@ -9,42 +9,42 @@ const productos =[
     },
 {
     id:2,
-    nombre:"La noche estrellada",
+    nombre:"Los nenúfares",
     categoria:"Pintura",
-    descripcion:"Van Gogh",
-    precio: 10000,
-    imagen:"imagenes/lanoche.webp"
+    descripcion:"Claude Monet",
+    precio: 12000,
+    imagen:"imagenes/nenufares.webp"
     },
 {
     id:3,
-    nombre:"La noche estrellada",
+    nombre:"Laberinto",
     categoria:"Pintura",
-    descripcion:"Van Gogh",
+    descripcion:"Leonora Carrington",
     precio: 10000,
-    imagen:"imagenes/lanoche.webp"
+    imagen:"imagenes/laberinto.webp"
     },
 {
     id:4,
-    nombre:"La noche estrellada",
+    nombre:"El drama",
     categoria:"Pintura",
-    descripcion:"Van Gogh",
-    precio: 10000,
-    imagen:"imagenes/lanoche.webp"
+    descripcion:"Raquel Forner",
+    precio: 11000,
+    imagen:"imagenes/drama.jpg"
     },
 {
     id:5,
-    nombre:"La noche estrellada",
+    nombre:"La persistencia de la memoria",
     categoria:"Pintura",
-    descripcion:"Van Gogh",
-    precio: 10000,
-    imagen:"imagenes/lanoche.webp"
+    descripcion:"Salvador Dalí",
+    precio: 13000,
+    imagen:"imagenes/memoria.jpg"
     },
 {
     id:6,
-    nombre:"La noche estrellada",
+    nombre:"Sin pan y sin trabajo",
     categoria:"Pintura",
-    descripcion:"Van Gogh",
-    precio: 10000,
-    imagen:"imagenes/lanoche.webp"
+    descripcion:"Ernesto de la Cárcova",
+    precio: 14000,
+    imagen:"imagenes/sinpan.jpg"
     },
 ];
